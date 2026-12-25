@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-io-uring
-- **Description:** Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface
-- **Implementation:** Rust — 3 source file(s), ~627 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics
+- **Implementation:** Rust — 3 source file(s), ~631 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** chore: onboard to fleet standard (docs, manifest contract, interconnect) (2026-12-25)
-- **Working tree:** 5 uncommitted change(s)
+- **Working tree:** 10 uncommitted change(s)
 
 ## Connection status
 
@@ -20,16 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** sigmaos-io-uring
-- **Depends on:** SigmaOS-system
+- **Provides:** io-uring-model, async-io-protocol
+- **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** opcode backend mapping, registered buffers, poll/timeout semantics, multishot
+- **Test evidence:** 8 tests green; CLI e2e verified (demo ops→consume→complete→drain with user_data matching; bad sizes rejected)
+- Declared next milestone: opcode backend mapping, registered buffers, poll/timeout semantics, multishot
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

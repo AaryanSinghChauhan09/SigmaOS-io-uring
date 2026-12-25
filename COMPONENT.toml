@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-io-uring"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface"
+description = "io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics"
 upstream = []
 
 [contract]
-provides = ["sigmaos-io-uring"]
-depends_on = ["SigmaOS-system"]
+provides = ["io-uring-model", "async-io-protocol"]
+depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "8 tests green; CLI e2e verified (demo ops→consume→complete→drain with user_data matching; bad sizes rejected)"
+next_milestone = "opcode backend mapping, registered buffers, poll/timeout semantics, multishot"
