@@ -1,6 +1,6 @@
 # SigmaOS-io-uring
 
-SigmaOS SigmaOS-io-uring component
+Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface
 
 - **Category:** System Services
 - **Engine:** io-uring

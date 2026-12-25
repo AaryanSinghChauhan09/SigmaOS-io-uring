@@ -4,12 +4,12 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS SigmaOS-io-uring component"
+description = "Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface"
 upstream = []
 
 [contract]
-provides = ["component"]
-depends_on = []
+provides = ["sigmaos-io-uring"]
+depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Scaffold"
