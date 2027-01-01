@@ -23,3 +23,16 @@ Single mechanism-only module; no unsafe, no kernel dependency — pure protocol 
 ## 4. Honest limits & scope split
 
 No kernel io_uring, no fds/buffers/personality — SQE opcodes are data, not executed. Real I/O backends are a future layer. Distinct from `SigmaOS-async-io`/runtime components which own executors; this owns the ring protocol model.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** opcode backend mapping, registered buffers, poll/timeout semantics, multishot
+- **Test evidence:** 8 tests green; CLI e2e verified (demo ops→consume→complete→drain with user_data matching; bad sizes rejected)
+- Declared next milestone: opcode backend mapping, registered buffers, poll/timeout semantics, multishot
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
