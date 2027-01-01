@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-io-uring
 - **Description:** io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics
-- **Implementation:** Rust — 3 source file(s), ~631 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 3 source file(s), ~631 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Beta
-- **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: onboard to fleet standard (docs, manifest contract, interconnect) (2026-12-25)
-- **Working tree:** 10 uncommitted change(s)
+- **Tests:** no `tests/` dir · **CI workflows:** 2
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
