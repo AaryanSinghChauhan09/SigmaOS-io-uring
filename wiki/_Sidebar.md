@@ -1,6 +1,7 @@
 ## SigmaOS-io-uring
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-io-uring — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-io-uring — Regression Matrix
 - [SIGMAOS-IO-URING_Wiki](SIGMAOS-IO-URING_Wiki.md) — SigmaOS-SigmaOS-io-uring Component Wiki
 
