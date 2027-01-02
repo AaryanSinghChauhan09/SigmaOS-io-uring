@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-io-uring — ring protocol CLI.
 //!
 //!   create --sq N --cq M            describe/create a ring (sizes pow2)
